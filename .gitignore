@@ -3,3 +3,7 @@
 /*.png
 /trace.jsonl
 .DS_Store
+/.vscode/
+/.zed/
+AGENTS.md
+CLAUDE.md
